@@ -1,0 +1,12 @@
+/workspace/src/main/java/com/example/portal/InteriorDesignPortalApplication.java
+/workspace/src/main/java/com/example/portal/config/WebConfig.java
+/workspace/src/main/java/com/example/portal/domain/Address.java
+/workspace/src/main/java/com/example/portal/domain/AgreementDraft.java
+/workspace/src/main/java/com/example/portal/domain/Client.java
+/workspace/src/main/java/com/example/portal/repository/AddressRepository.java
+/workspace/src/main/java/com/example/portal/repository/AgreementDraftRepository.java
+/workspace/src/main/java/com/example/portal/repository/ClientRepository.java
+/workspace/src/main/java/com/example/portal/service/ClientInfoService.java
+/workspace/src/main/java/com/example/portal/web/ClientInfoController.java
+/workspace/src/main/java/com/example/portal/web/dto/ClientInfoRequest.java
+/workspace/src/main/java/com/example/portal/web/dto/ClientInfoResponse.java
