@@ -1,0 +1,12 @@
+com/example/portal/web/ClientInfoController.class
+com/example/portal/domain/AgreementDraft.class
+com/example/portal/repository/ClientRepository.class
+com/example/portal/service/ClientInfoService.class
+com/example/portal/config/WebConfig.class
+com/example/portal/web/dto/ClientInfoResponse.class
+com/example/portal/domain/Address.class
+com/example/portal/domain/Client.class
+com/example/portal/web/dto/ClientInfoRequest.class
+com/example/portal/repository/AgreementDraftRepository.class
+com/example/portal/repository/AddressRepository.class
+com/example/portal/InteriorDesignPortalApplication.class
